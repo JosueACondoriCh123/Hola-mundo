@@ -3,10 +3,10 @@ using namespace std;
 
 int main()
 {
-    std::cout<<"Bajo el cielo más puro de América" <<endl;
-    std::cout<<"Y en la tierra de Ñuflo de Chávez" <<endl;
-    std::cout<<"Libertad van trinando las aves" <<endl;
-    std::cout<<"De sureste ostentando el primor";
+    cout<<"Bajo el cielo más puro de América" <<endl;
+    cout<<"Y en la tierra de Ñuflo de Chávez" <<endl;
+    cout<<"Libertad van trinando las aves" <<endl;
+    cout<<"De sureste ostentando el primor";
 
     return 0;
 }
