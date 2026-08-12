@@ -1,0 +1,15 @@
+#include <iostream>
+
+using namespace std;
+int main()
+{
+    float  a,b,media;
+    cout<<"Escrbir primer dato: ";
+    cin>>a;
+    cout<<"Escrbir segundo dato: ";
+    cin>>b;
+    media=(a+b)/2;
+    cout<<"El resultado de la media de los siguentes datos es: "<<media;
+
+    return 0;
+}
