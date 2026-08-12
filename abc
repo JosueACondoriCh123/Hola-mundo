@@ -1,0 +1,18 @@
+#include <iostream>
+#include <math.h>
+using namespace std;
+int main()
+{
+    int a,b,c,s,area;
+    cout<<"Estimado escriba el primer lado del triangulo: ";
+    cin>>a;
+    cout<<"Estimado escriba el segundo lado del triangulo: ";
+    cin>>b;
+    cout<<"Estimado escriba el tercer lado del triangulo: ";
+    cin>>c;
+    s=(a+b+c)/2;
+    area=sqrt(s*(s-a)*(s-b)*(s-c));
+    cout<<"El resultado del area es: "<<area;
+
+    return 0;
+}
