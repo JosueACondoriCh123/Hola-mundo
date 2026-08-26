@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, i;
+    cout << "Introduce el valor a:" << endl;
+    cin >> a;
+    cout << "Introduce el valor b:" << endl;
+    cin >> b;
+    i = a;
+    a = b;
+    b = i;
+    cout << "Valores intercambiados" << endl;
+    cout << "a=" << a << endl;
+    cout << "b=" << b << endl;
+
+    return 0;
+}
