@@ -1,0 +1,29 @@
+
+#include <iostream>
+using namespace std;
+int main (){
+    double h,h1,p,s,r,r1,r2,r3,r4;
+    cout<<"Menu"<<endl;
+    cout<<"1. Hamburguesas: "<<endl;
+    cout<<"2. Hamburguesas con queso: "<<endl;
+    cout<<"3. Papas Fritas: "<<endl;
+    cout<<"4. Soda: "<<endl;
+    cout<<"Introduzca la cantidad de hamburguesas compradas: "<<endl;
+    cin>>h;
+    cout<<"Introduzca la cantidad de hamburguesas con queso compradas: "<<endl;
+    cin>>h1;
+    cout<<"Introduzca la cantidad de papas fritas compradas: "<<endl;
+    cin>>p;
+    cout<<"Introduzca la cantidad de sodas compradas: "<<endl;
+    cin>>s;
+    r=h*3;
+    r1=h1*5;
+    r2=p*2.5;
+    r3=s*2.0;
+    r4=r+r1+r2+r3;    
+    cout<<"El costo total de las hamburguesas es: "<<r<<endl;
+    cout<<"El costo total de las hamburguesas con queso es: "<<r1<<endl;
+    cout<<"El costo total de papas fritas es: "<<r2<<endl;
+    cout<<"El costo total de sodas es: "<<r3<<endl;
+    cout<<"El costo total de todos los productos es: "<<r4;
+}
