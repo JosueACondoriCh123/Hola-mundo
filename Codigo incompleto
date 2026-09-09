@@ -1,0 +1,52 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a,b;
+    double cantidad=0, capapas=0,casodas,caham=0,cahamque=0;
+    do {
+        cout<<"---------Menu----------"<<endl;
+        cout<<"1. Hamburguesas Bs 3.00"<<endl;
+        cout<<"2. Hamburguesas con queso Bs 5.00"<<endl;
+        cout<<"3. Papas Fritas Bs 2.50"<<endl;
+        cout<<"4. Soda Bs 2.00"<<endl;
+        cout<<"5. Volver atras"<<endl;
+        cout<<"Que deseas pedir: "<<endl;
+        cin>>a;
+        cout<<"Seleccione la cantidad: "<<endl;
+        cin>>b;
+        switch (a) {
+        case 1:
+            cout<<"Cuantas hamburguesas deseas comprar: "<<cin<<cantidad<<endl;
+            r=cantidad
+            break;
+        case 2:
+            r=a*b;
+            cout<<"Cuantas hamburguesas con queso deseas comprar: "<<cin<<cantidad<<endl;
+            break;
+        case 3:
+            r=a*b;
+            cout<<""<<r;
+            break;
+        case 4:
+            r=a*b;
+            cout<<"Cuantas papas deseas comprar: "<<cin<<cantidad<<endl;
+            break;
+        case 5:
+            cout<<"Cuantas sodas deseas comprar: "<<cin<<cantidad<<endl;
+            break;
+            return 0;
+        default:
+            cout<<"Opcion no encontrada, intentar de nuevo";
+            break;
+            return 0;
+    }
+    while ();
+    
+    return 0;
+    }
+    
+    
+
+    return 0;
+}
