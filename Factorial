@@ -1,0 +1,25 @@
+#include <iostream>
+#include <cmath>
+#include <math.h>
+using namespace std;
+int main()
+{
+    float suma = 0,x,s;
+    int n,r=1;
+    int resto = 0;
+    cout << "Introduzcale un valor entero para N";
+    cin >> n;
+    cout << "Introduzcale un valor entero para X";
+    cin >> x;
+    for (int i= 1; i<=n; i++ )
+    {
+        r *= i;
+        s = pow(x,i) / (r);
+        suma = suma + s;
+    }
+    cout << suma << '\n' << " Es el resultado entre la suma de todos los valores de n";
+ 
+   
+
+    return 0;
+}
