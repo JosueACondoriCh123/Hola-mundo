@@ -1,29 +1,33 @@
 #include <iostream>
-using namespace std;
-int main()
-{
-    int suma = 0;
-    int n;
-    int resto = 0;
-    char y, Y;
-    int opcion;
-    do {
-        cout << "Introduzcale un valor entero a N" << '\n';
-        cin >> n;
-        while (n>0);
-    }
+#include <cmath> // std::abs para manejar enteros negativos
 
-    while (n != 0);
-    {
-        resto = n % 10;
-        n = n / 10;
-        suma = suma + resto;
-        cout << suma << " Es el resultado de la suma entre todos sus digitos" << '\n';
-        do {
-            cout << "Desea introducir un nuevo valor" << "Y/n";
-            cin >> opcion;
-        } while (opcion == "Y");
-    }
-   
+using namespace std;
+
+int main() {
+    char opcion;
+
+    do {
+        int n;
+        int suma = 0;
+
+        cout << "Introduzca un valor entero para N: ";
+        cin >> n;
+
+
+        int numTemp = abs(n);
+        while (numTemp > 0) {
+            int resto = numTemp % 10;
+            suma += resto;
+            numTemp /= 10;
+        }
+
+        cout << "La suma de los digitos es: " << suma << '\n';
+
+        cout << "¿Desea introducir un nuevo valor? (Y/n): ";
+        cin >> opcion;
+
+    } while (opcion == 'Y' || opcion == 'y');
+
     return 0;
 }
+
